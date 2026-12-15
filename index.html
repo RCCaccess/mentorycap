@@ -215,6 +215,10 @@ section[id],article[id]{scroll-margin-top:145px}
 .pathCard .eyebrow{margin:0}.pathCard h2{font-size:28px}.pathCard p{color:var(--muted);line-height:1.65}.pathCard .pathMeta{font-size:13px;color:var(--muted);margin-top:auto}.pathCard .pathLink{font-size:14px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}.pathCard .btn{border:1px solid var(--border2);max-width:100%;text-align:center}.btn{font-family:inherit}.btn:focus-visible,a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 @media(max-width:760px){.pathGrid{grid-template-columns:1fr}.pathCard{padding:24px}.pathCard .btn,.heroInner .actions .btn{width:100%}.paths,.academy{padding:60px 0}.navCta .btn{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+/* Contraste de acciones principales */
+.btn.primary,.btn.primary:visited,.btn.primary:hover,.btn.primary:focus,.btn.primary:active{background:#f3f4f6;color:#0a0b0d!important;border-color:#f3f4f6}
+.btn.primary *{color:#0a0b0d!important}
+.pathCard .btn{min-height:46px}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script></head>
 <body>
@@ -253,13 +257,13 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="sectionHead"><div class="eyebrow">ELIGE TU CAMINO</div><h2>Dos formas de participar.</h2></div>
   <div class="pathGrid">
    <article class="pathCard" id="partners"><div class="eyebrow">MENTORYCAP PARTNERS</div><h2>RC Capital</h2><p>Participa en los mercados sin operar directamente. Nosotros nos encargamos del análisis y la operativa.</p><p class="pathMeta">Desde US$500 · Capital sujeto a riesgo</p><button type="button" class="btn primary" onclick="rcOpenApplication()">Solicitar ingreso →</button><a class="pathLink" href="#rc-capital">Conocer el servicio y sus costos ↓</a></article>
-   <article class="pathCard"><div class="eyebrow">MENTORYCAP ACADEMY</div><h2>Aprende a operar.</h2><p>Desarrolla tu criterio y tus habilidades en los mercados financieros con formación online o entrenamiento privado.</p><p class="pathMeta">Curso online · Entrenamiento 1:1</p><a class="btn ghost" href="#academy">Explorar formación →</a></article>
+   <article class="pathCard"><div class="eyebrow">MENTORYCAP ACADEMY</div><h2>Aprende a operar.</h2><p>Desarrolla tu criterio y tus habilidades en los mercados financieros con formación online o entrenamiento privado.</p><p class="pathMeta">Curso online · Entrenamiento 1:1</p><a class="btn primary" href="#curso-online">Curso online →</a><a class="btn ghost" href="#entrenamiento-privado">Entrenamiento privado 1:1 →</a></article>
   </div>
  </div>
 </section>
 <section class="section academy" id="academy"><div class="container"><div class="sectionHead"><div class="eyebrow">MENTORYCAP ACADEMY</div><h2>Invierte en tu conocimiento.</h2><p>Elige cómo quieres aprender a operar los mercados financieros.</p></div><div class="pathGrid">
- <article class="pathCard"><div class="eyebrow">A TU RITMO</div><h2>Curso online</h2><p>Formación digital para desarrollar conocimientos de análisis, operativa y gestión de riesgo.</p><button type="button" class="btn primary" onclick="openContact('curso')">Consultar acceso al curso →</button><p class="pathMeta">Solicita información sobre precio y disponibilidad.</p></article>
- <article class="pathCard"><div class="eyebrow">FORMACIÓN PERSONALIZADA</div><h2>Entrenamiento privado 1:1</h2><p>Sesiones individuales con Oscar Rojas, adaptadas a tu experiencia y objetivos de aprendizaje.</p><button type="button" class="btn ghost" onclick="openContact('mentoria')">Solicitar entrenamiento →</button><p class="pathMeta">Sujeto a disponibilidad.</p></article>
+ <article class="pathCard" id="curso-online"><div class="eyebrow">A TU RITMO</div><h2>Curso online</h2><p>Aprende a tu ritmo y construye una base sólida para analizar los mercados, desarrollar tu estrategia y gestionar el riesgo.</p><button type="button" class="btn primary" onclick="openContact('curso')">Quiero acceder al curso →</button><p class="pathMeta">Consulta el acceso, precio y disponibilidad del programa.</p></article>
+ <article class="pathCard" id="entrenamiento-privado"><div class="eyebrow">FORMACIÓN PERSONALIZADA</div><h2>Entrenamiento privado 1:1</h2><p>Trabaja directamente con Oscar Rojas en sesiones individuales diseñadas alrededor de tu experiencia, tus dudas y tus objetivos.</p><button type="button" class="btn primary" onclick="openContact('mentoria')">Quiero mi entrenamiento 1:1 →</button><p class="pathMeta">Sujeto a disponibilidad.</p></article>
  </div><p class="footRisk">La formación es educativa y no garantiza resultados ni rentabilidad.</p></div></section>
 <!-- UNA IDEA SIMPLE -->
 <section class="section reveal" id="como-funciona">
@@ -294,8 +298,8 @@ section[id],article[id]{scroll-margin-top:145px}
     </div>
     <div>
       <p class="copy">En MentoryCap acompañamos a personas uno a uno, creamos cursos digitales y construimos comunidad. Con el tiempo, vimos una realidad que se repetía: las ganas de aprender estaban, pero el tiempo y la energía no siempre alcanzaban.</p>
-      <p class="copy">Había personas que terminaban su jornada demasiado agotadas para concentrarse. Otras ya sabían operar, pero no encontraban un espacio en su calendario. Y para muchas, atravesar una racha de pérdidas —parte de los mercados— resultaba más difícil de lo que habían imaginado.</p>
-      <p class="copy">Entonces entendimos algo: muchas de esas personas buscaban una forma de poner su dinero a trabajar que pudiera convivir con la vida que ya tenían.</p>
+      <p class="copy">Cada persona tiene objetivos y tiempos diferentes. Algunas quieren desarrollar sus habilidades como traders; otras prefieren participar en los mercados sin dedicar horas a la operativa diaria.</p>
+      <p class="copy">Por eso construimos dos caminos complementarios: formación para quienes quieren aprender y gestión de capital para quienes buscan una alternativa a operar por su cuenta.</p>
       <p class="copy"><strong style="color:var(--text)">MentoryCap nos permitió escuchar esa necesidad. RC Capital nació para responder a ella.</strong></p>
       <p class="copy">Creamos un servicio en el que tú aportas tu capital y nosotros nos encargamos del análisis, la operativa y la gestión del riesgo, con seguimiento cercano y claridad sobre tu cuenta.</p>
       <p class="copy"><strong style="color:var(--text)">Para que poner tu capital a trabajar no signifique dejar de dedicar tiempo a lo que más valoras.</strong></p>
@@ -308,18 +312,18 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="container">
     <div class="rcIntro">
       <div class="eyebrow">MENTORYCAP PARTNERS · RC CAPITAL</div>
-      <h2>Nuestra primera estrategia para hacer más accesibles los mercados financieros.</h2>
-      <p style="color:var(--muted);font-size:16.5px;margin-top:18px;line-height:1.65">RC Capital es el primer servicio dentro del ecosistema MentoryCap. Permite asignar capital a una estrategia de operación en los mercados financieros, con exposición a pérdidas.</p>
+      <h2>Tu capital puede ser el comienzo de algo más grande.</h2>
+      <p style="color:var(--muted);font-size:16.5px;margin-top:18px;line-height:1.65">Creamos RC Capital para quienes quieren ir más allá del ahorro y explorar nuevas oportunidades para su dinero. Combinamos análisis de mercado, estrategia y tecnología para gestionar tu inversión, mientras tú sigues dedicando tiempo a lo que más importa en tu vida.</p>
     </div>
     <div class="actions" style="margin-bottom:32px"><button type="button" class="btn primary" onclick="rcOpenApplication()">Solicitar ingreso a RC Capital →</button></div>
     <div class="rcList">
       <div class="rcRow">
         <div class="rcLabel">Capital inicial</div>
-        <div class="rcVal">La estrategia está diseñada para trabajar con un capital inicial mínimo de <b>US$500</b>: un monto modesto dentro de los mercados financieros que permite distribuir las posiciones y mantener margen de maniobra ante la volatilidad, sin eliminar el riesgo de pérdida parcial o total.</div>
+        <div class="rcVal">Puedes comenzar desde <b>US$500</b> y ampliar tu inversión a tu ritmo, según tus objetivos y capacidad financiera.</div>
       </div>
       <div class="rcRow">
         <div class="rcLabel">Cómo funciona</div>
-        <div class="rcVal">Tu capital se asigna a la estrategia de RC Capital. A partir de ahí, tú solo monitoreas — nosotros nos encargamos del resto.</div>
+        <div class="rcVal">Vinculas tu capital a nuestra estrategia y puedes seguir su evolución desde tu portal privado.</div>
       </div>
       <div class="rcRow">
         <div class="rcLabel">Qué hacemos nosotros</div>
@@ -355,7 +359,7 @@ section[id],article[id]{scroll-margin-top:145px}
     <div class="sectionHead">
       <div class="eyebrow">UN EJEMPLO SENCILLO</div>
       <h2>Imagina que decides comenzar con $500.</h2>
-      <p>Así se reparten los resultados dentro de RC Capital. No es una promesa de ganancia — es simplemente cómo está estructurado el servicio.</p>
+      <p>Conoce cómo compartimos los resultados positivos de la estrategia y cómo funciona nuestra estructura de participación.</p>
     </div>
     <div class="example">
       <div class="exampleTop">
@@ -382,7 +386,7 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="container">
     <div class="sectionHead">
       <div class="eyebrow">¿PARA QUIÉN ES?</div>
-      <h2>RC Capital tiene sentido si te reconoces aquí.</h2>
+      <h2>Una nueva forma de participar en los mercados.</h2>
     </div>
     <div class="whoGrid">
       <div class="whoCol yes">
@@ -411,8 +415,8 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="container">
     <div class="sectionHead">
       <div class="eyebrow">RIESGO</div>
-      <h2>Los mercados también tienen riesgo.</h2>
-      <p>Tu capital está expuesto a la volatilidad de los mercados. Preferimos que lo sepas antes de empezar, no después.</p>
+      <h2>Invierte con información y perspectiva.</h2>
+      <p>Comprender cómo se comportan los mercados es parte de tomar decisiones informadas. Tu inversión está expuesta a la volatilidad y puede generar pérdidas parciales o totales.</p>
     </div>
     <div class="riskBox">
       <h3>Lo que debes saber</h3>
@@ -421,7 +425,7 @@ section[id],article[id]{scroll-margin-top:145px}
         <div class="riskItem"><b>·</b>No existen rendimientos garantizados.</div>
         <div class="riskItem"><b>·</b>Los resultados pasados no garantizan resultados futuros.</div>
         <div class="riskItem"><b>·</b>Puedes solicitar retiros parciales o totales con al menos 24 horas de anticipación.</div>
-        <div class="riskItem"><b>·</b>Nunca prometemos una rentabilidad segura — en los mercados financieros, eso no existe.</div>
+        <div class="riskItem"><b>·</b>Invierte únicamente capital cuya pérdida puedas asumir.</div>
       </div>
     </div>
   </div>
@@ -432,8 +436,8 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="container" style="max-width:760px">
     <div class="sectionHead" style="max-width:100%">
       <div class="eyebrow">TRANSPARENCIA</div>
-      <h2>Sin letras pequeñas.</h2>
-      <p>Preferimos responder estas preguntas antes de que tengas que hacerlas.</p>
+      <h2>Claridad desde el primer día.</h2>
+      <p>Conoce los detalles de tu inversión antes de dar el siguiente paso.</p>
     </div>
     <div style="margin-top:36px">
       <details class="faqItem">
@@ -462,7 +466,7 @@ section[id],article[id]{scroll-margin-top:145px}
       </details>
       <details class="faqItem">
         <summary>¿Qué no prometemos?</summary>
-        <p>No prometemos rentabilidad garantizada, resultados rápidos ni ausencia de riesgo. Eso no existe en los mercados financieros, y no vamos a decir lo contrario.</p>
+        <p>Nuestro enfoque se centra en el análisis, la disciplina y la gestión del riesgo. No garantizamos rentabilidad ni plazos para obtener resultados.</p>
       </details>
     </div>
   </div>
@@ -493,7 +497,7 @@ section[id],article[id]{scroll-margin-top:145px}
   <div class="container">
     <div class="sectionHead">
       <h2>Elige tu próximo paso.</h2>
-      <p class="lead">Ya sea invertir o aprender, estamos aquí para explicarte cómo comenzar.</p>
+      <p class="lead">Tu próxima etapa comienza con una decisión. Explora las oportunidades de inversión o desarrolla tus habilidades con nosotros.</p>
     </div>
     <div class="actions">
       <button type="button" class="btn primary" onclick="rcOpenApplication()">Solicitar ingreso a RC Capital</button>
@@ -567,8 +571,11 @@ section[id],article[id]{scroll-margin-top:145px}
 function openContact(kind){
  const form=document.getElementById('contactForm');
  const academy=kind==='curso'||kind==='mentoria';
+ const interest=form.elements.interes;
+ interest.closest('div').hidden=academy;
+ document.querySelector('#contactBackdrop .sub').textContent=kind==='curso'?'Déjanos tus datos para recibir información de acceso al curso online.':kind==='mentoria'?'Déjanos tus datos para coordinar tu entrenamiento privado.':'Cuéntanos un poco sobre ti y te contactamos por correo.';
  form.elements.interes.value=kind==='curso'?'Curso online':kind==='mentoria'?'Entrenamiento privado 1:1':'Conocer RC Capital';
- form.elements.subject.value=academy?'Nueva consulta MentoryCap Academy':'Nuevo mensaje desde MentoryCap / RC Capital';
+ form.elements.subject.value=kind==='curso'?'MentoryCap Academy — Curso online':kind==='mentoria'?'MentoryCap Academy — Entrenamiento privado 1:1':'Nuevo mensaje desde MentoryCap / RC Capital';
  document.getElementById('contactTitle').textContent=kind==='curso'?'Curso online':kind==='mentoria'?'Entrenamiento privado 1:1':'Hablemos sobre tu capital';
  document.getElementById('contactMsg').textContent='';
  document.getElementById('contactBackdrop').classList.add('open');
@@ -596,6 +603,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
       msg.className = 'formMsg ok';
       msg.textContent = '¡Listo! Te contactamos pronto por correo.';
       form.reset();
+      if(form.elements.interes.closest('div').hidden) form.elements.interes.value=formData.get('interes');
     } else {
       msg.className = 'formMsg err';
       msg.textContent = 'Algo salió mal. Intenta de nuevo.';
